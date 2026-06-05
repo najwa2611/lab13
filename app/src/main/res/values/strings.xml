@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">mapapplication</string>
+    <string name="new_location">Nouvelle position: Lat: %.4f, Lon: %.4f, Alt: %.2fm, Précision: %.2fm</string>
+</resources>
